@@ -1,0 +1,35 @@
+{
+    "name": "magecopilot/search-stack",
+    "description": "MageCopilot Open-Source Search Stack - Zero-lock RabbitMQ CDC (EdgeSync) and <14KB Preact Search Island for Hyva and Luma on Magento 2, Mage-OS & Adobe Commerce",
+    "type": "metapackage",
+    "license": "OSL-3.0",
+    "homepage": "https://magecopilot.com/products/search-island",
+    "keywords": [
+        "magento2",
+        "mage-os",
+        "adobe-commerce",
+        "typesense",
+        "search",
+        "cdc",
+        "preact",
+        "hyva",
+        "luma",
+        "metapackage"
+    ],
+    "authors": [
+        {
+            "name": "MageCopilot Team",
+            "email": "support@magecopilot.com",
+            "homepage": "https://magecopilot.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/MageCopilot/module-search-island/issues",
+        "source": "https://github.com/MageCopilot"
+    },
+    "require": {
+        "php": "~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
+        "magecopilot/module-edge-sync": "^1.0",
+        "magecopilot/module-search-island": "^1.0"
+    }
+}
